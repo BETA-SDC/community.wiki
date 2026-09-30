@@ -1,4 +1,3 @@
-Welcome to the community wiki!
 # β书院 SDC Wiki
 
 欢迎来到 β书院学生发展委员会（SDC）Wiki。
@@ -53,3 +52,7 @@ Welcome to the community wiki!
 - **参考资源**：去哪里查资料
 
 具体规则以各 Wiki 页面中的正式内容为准。
+
+## 资料来源
+
+Wiki 页面整理自 [BETA-SDC/community](https://github.com/BETA-SDC/community) 仓库。
