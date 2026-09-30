@@ -2,47 +2,54 @@
 
 Welcome to the Beta College Student Development Committee (SDC) Wiki.
 
-The Wiki is the task-oriented entry point. Authoritative content and version history are maintained in [`community/docs`](https://github.com/BETA-SDC/community/tree/main/docs).
+This Wiki organizes regulations, activity workflows, collaboration guidelines, and reference materials by practical use.
 
 [中文 Wiki](Home)
 
 ## New Member Orientation
 
-1. [Why We Use GitHub](https://github.com/BETA-SDC/community/blob/main/docs/resources/why-we-use-github.md)
-2. [Activities and Publicity](https://github.com/BETA-SDC/community/blob/main/docs/procedures/event/README.md)
-3. [Issue Collaboration Guidelines](https://github.com/BETA-SDC/community/blob/main/docs/procedures/event/issue-collaboration-guidelines.md)
-4. [SDC Member Standards Test](https://github.com/BETA-SDC/community/blob/main/docs/resources/member-test/questions.md)
+1. [Why We Use GitHub](Why-We-Use-GitHub)
+2. [Activities and Publicity](Activity-Workflow-English)
+3. [Issue Collaboration Guidelines](Issue-Collaboration-English)
+4. [SDC Member Standards Test](Member-Standards-Test)
 
 ## Activity Workflow
 
 ### Planning and Collaboration
 
-- [Activities and Publicity](https://github.com/BETA-SDC/community/blob/main/docs/procedures/event/README.md)
-- [Issue Collaboration Guidelines](https://github.com/BETA-SDC/community/blob/main/docs/procedures/event/issue-collaboration-guidelines.md)
+- [Activities and Publicity](Activity-Workflow-English)
+- [Issue Collaboration Guidelines](Issue-Collaboration-English)
 
 ### Materials and Execution
 
-- [Activity Materials Preparation](https://github.com/BETA-SDC/community/blob/main/docs/procedures/event/activity-material-preparation-guidelines.md)
-- [event-proposal Repository File Naming Rules](https://github.com/BETA-SDC/community/blob/main/docs/procedures/event/event-proposal-repo-naming-regulation.md)
-- [Sign-In Record Guidelines](https://github.com/BETA-SDC/community/blob/main/docs/procedures/event/sign-in-record-guidelines.md)
+- [Activity Materials Preparation](Activity-Materials-English)
+- [event-proposal Repository File Naming Rules](Event-Proposal-Naming-English)
+- [Sign-In Record Guidelines](Sign-In-Records-English)
 
 ### Messages and Media
 
-- [Message Archive Guidelines](https://github.com/BETA-SDC/community/blob/main/docs/procedures/event/message-archive-guidelines.md)
-- [Media Capture Guidelines](https://github.com/BETA-SDC/community/blob/main/docs/procedures/event/media-capture-guidelines.md)
+- [Message Archive Guidelines](Message-Archive-English)
+- [Media Capture Guidelines](Media-Capture-English)
 
 ## Regulations
 
-- [2026 Managing Department Duty Arrangement Rules](https://github.com/BETA-SDC/community/blob/main/docs/regulations/duty_roster_regulation_2026.md)
-- [Public Space Duty Sheet](https://github.com/BETA-SDC/community/blob/main/docs/regulations/2026-2027Beta_College_Public_Space_Duty_Sheet.csv)
-
-Historical regulations remain archived in `docs/regulations/` and are not shown as current Wiki entries.
+- [2026 Managing Department Duty Arrangement Rules](Duty-Roster-2026)
+- [Public Space Duty Sheet](Public-Space-Duty-Sheet)
 
 ## Information and Privacy
 
-- [Private Information References](https://github.com/BETA-SDC/community/blob/main/docs/procedures/privacy/private-information-reference.md)
+- [Private Information References](Private-Information-English)
 
 ## Resources and Help
 
-- [Resource Download Addresses](https://github.com/BETA-SDC/community/blob/main/docs/resources/resource-download-address.md)
-- [Logo and Visual Assets](https://github.com/BETA-SDC/community/blob/main/logos/README.md)
+- [Resource Download Addresses](Resource-Downloads)
+- [SDC Member Standards Test](Member-Standards-Test)
+- [Logo and Visual Assets](Visual-Assets)
+
+## Document Taxonomy
+
+- **Regulations**: what must be followed
+- **Procedures**: how recurring work should be done
+- **Resources**: tools, tutorials, background information, and references
+
+The Wiki pages are organized from the public materials in the [BETA-SDC/community](https://github.com/BETA-SDC/community) repository.
