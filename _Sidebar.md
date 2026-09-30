@@ -1,6 +1,7 @@
 ## β书院 SDC Wiki
 
 - [首页](Home)
+- [English Wiki](Home-English)
 
 ### 新成员
 
@@ -20,7 +21,6 @@
 ### 制度与隐私
 
 - [2026 年值日安排办法](Duty-Roster-2026)
-- [2023 年值日和大扫除安排](Duty-Roster-2023)
 - [公共空间值日表](Public-Space-Duty-Sheet)
 - [私有信息引用说明](Private-Information)
 

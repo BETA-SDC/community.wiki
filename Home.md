@@ -4,6 +4,8 @@
 
 本 Wiki 按实际工作场景整理组织制度、活动流程、协作规范和参考资料。
 
+[English Wiki](Home-English)
+
 ## 新成员入门
 
 1. [为什么使用 GitHub](Why-We-Use-GitHub)
@@ -32,7 +34,6 @@
 ## 组织制度
 
 - [2026 年综合治理部值日安排办法](Duty-Roster-2026)
-- [2023 年综合治理部值日和大扫除安排](Duty-Roster-2023)
 - [公共空间值日表](Public-Space-Duty-Sheet)
 
 ## 信息与隐私
