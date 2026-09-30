@@ -1,30 +1,21 @@
 ## β书院 SDC Wiki
 
-- [首页](Home)
-- [English Wiki](Home-English)
+- [中文首页](Home)
+- [English Home](Home-English)
 
-### 新成员
+### 中文文档
 
-- [为什么使用 GitHub](Why-We-Use-GitHub)
-- [成员规范测试题库](Member-Standards-Test)
+- [新成员入门](https://github.com/BETA-SDC/community/blob/main/docs/resources/why-we-use-github.md)
+- [活动与宣传](https://github.com/BETA-SDC/community/blob/main/docs/procedures/event/README.zh.md)
+- [Issue 协作规范](https://github.com/BETA-SDC/community/blob/main/docs/procedures/event/issue-collaboration-guidelines.zh.md)
+- [活动物资准备](https://github.com/BETA-SDC/community/blob/main/docs/procedures/event/activity-material-preparation-guidelines.zh.md)
+- [通知与媒体](https://github.com/BETA-SDC/community/blob/main/docs/procedures/event/message-archive-guidelines.zh.md)
+- [制度与隐私](https://github.com/BETA-SDC/community/tree/main/docs)
 
-### 活动流程
+### English Documents
 
-- [活动与宣传流程](Activity-Workflow)
-- [Issue 协作规范](Issue-Collaboration)
-- [活动物资准备](Activity-Materials)
-- [event-proposal 文件命名规范](Event-Proposal-Naming)
-- [通知归档规范](Message-Archive)
-- [签到记录整理规范](Sign-In-Records)
-- [素材拍摄与交付规范](Media-Capture)
-
-### 制度与隐私
-
-- [2026 年值日安排办法](Duty-Roster-2026)
-- [公共空间值日表](Public-Space-Duty-Sheet)
-- [私有信息引用说明](Private-Information)
-
-### 资源
-
-- [资源下载地址](Resource-Downloads)
-- [Logo 与视觉素材](Visual-Assets)
+- [Activities and Publicity](https://github.com/BETA-SDC/community/blob/main/docs/procedures/event/README.md)
+- [Issue Collaboration](https://github.com/BETA-SDC/community/blob/main/docs/procedures/event/issue-collaboration-guidelines.md)
+- [Activity Materials](https://github.com/BETA-SDC/community/blob/main/docs/procedures/event/activity-material-preparation-guidelines.md)
+- [Messages and Media](https://github.com/BETA-SDC/community/blob/main/docs/procedures/event/message-archive-guidelines.md)
+- [Regulations and Resources](https://github.com/BETA-SDC/community/tree/main/docs)
